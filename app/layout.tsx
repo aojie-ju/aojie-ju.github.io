@@ -61,7 +61,7 @@ const personSchema = {
   knowsLanguage: ['English', 'Mandarin Chinese'],
   email: 'mailto:aojieju@gmail.com',
   sameAs: [
-    'https://www.linkedin.com/in/aojie-ju-3b499216b/',
+    'https://www.linkedin.com/in/aojie-ju/',
     'https://github.com/aojie-ju',
   ],
 }

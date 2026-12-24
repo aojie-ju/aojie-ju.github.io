@@ -59,7 +59,7 @@ export default function Home() {
               </a>
               <span className="mx-2 text-ink/30" aria-hidden="true">·</span>
               <a
-                href="https://www.linkedin.com/in/aojie-ju-3b499216b/"
+                href="https://www.linkedin.com/in/aojie-ju/"
                 aria-label="Aojie Ju on LinkedIn"
                 className="hover:text-sage hover:underline"
               >
@@ -253,12 +253,12 @@ export default function Home() {
               <p className="text-sm leading-relaxed text-ink/85 mb-3">
                 I work on whether its AI can be trusted. I evaluate the
                 platform&apos;s LLM outputs with a judge model from a different
-                provider, blind expert labels and agreement statistics, and
-                calibrate AI ratings against human expert ratings. I also design
-                the LLM agents behind its verification and documentation work,
-                with separate drafting and fact-checking roles and a person
-                confirming every decision, so staff confirm decisions instead of
-                writing and checking by hand.
+                provider and agreement statistics, and calibrate AI ratings
+                against benchmark cases with expected scores set in advance. I
+                also design the LLM agents behind its verification and
+                documentation work, with separate drafting and fact-checking
+                roles and a person confirming every decision, so staff confirm
+                decisions instead of writing and checking by hand.
               </p>
               {techTags([
                 'AI agents',
@@ -355,7 +355,7 @@ export default function Home() {
         <section id="about" className="mb-20 scroll-mt-16">
           <h2 className="text-xl font-semibold mb-6">About</h2>
           <p className="text-sm leading-relaxed text-ink/85">
-            Currently in Urbana, IL, working as a data scientist at AristAI.
+            Currently in Champaign, IL, working as a data scientist at AristAI.
             Trained at UIUC (M.S. Data Science 2025; M.A. Political Science
             2024, within Ph.D. program), George Washington University (M.A.
             International Affairs 2020), and Nanjing University (B.A. History
@@ -376,7 +376,7 @@ export default function Home() {
           </a>
           <span className="mx-2" aria-hidden="true">·</span>
           <a
-            href="https://www.linkedin.com/in/aojie-ju-3b499216b/"
+            href="https://www.linkedin.com/in/aojie-ju/"
             aria-label="Aojie Ju on LinkedIn"
             className="hover:text-sage"
           >
