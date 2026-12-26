@@ -226,10 +226,10 @@ export default function Home() {
                 </span>
               </h3>
               <p className="text-sm leading-relaxed text-ink/85">
-                Sole-authored regression discontinuity design at the Cape/Boer
-                boundary in South Africa: the land system, not legal or cultural
-                Anglicization, drives 4–12% gaps in compulsory schooling and
-                household electricity today.
+                Sole-authored regression discontinuity design at the former
+                Cape/Boer boundary in South Africa (2,325 small areas):
+                household electricity is 8 points higher on the Cape side today;
+                the smaller schooling gap depends on bandwidth.
               </p>
             </article>
           </div>
